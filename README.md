@@ -42,7 +42,9 @@ Bottom Navigation med 3 tabs:
 
 ## Screenshots
 
-*Tilføj screenshots her*
+| Opgaver | Vaner | Økonomi |
+|---------|-------|---------|
+| ![Opgaver](screenshots/tasks.png) | ![Vaner](screenshots/habits.png) | ![Økonomi](screenshots/money.png) |
 
 ## Kør projektet
 
